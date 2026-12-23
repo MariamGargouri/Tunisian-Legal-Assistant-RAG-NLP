@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+numpy
+sentence-transformers
+google-genai
+faster-whisper
+gradio
+python-dotenv
+langgraph
